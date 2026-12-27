@@ -1,0 +1,14 @@
+{
+    "test_accuracy": 0.9652509652509652,
+    "weighted_precision": 0.9654175558135979,
+    "weighted_recall": 0.9652509652509652,
+    "weighted_f1_score": 0.9652266912460882,
+    "test_samples": 259,
+    "classes": [
+        "cat",
+        "cow",
+        "dog",
+        "human",
+        "siren"
+    ]
+}
